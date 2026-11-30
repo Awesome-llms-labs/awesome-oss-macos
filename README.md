@@ -1,8 +1,8 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **121 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **122 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository; licenses were checked against official files or metadata. Alook was verified on 2026-11-30 and the other entries on 2026-09-30.
 
-- ✅ **121/121** licenses verified from official sources
+- ✅ **122/122** licenses verified from official sources
 - 🍎 **48** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
@@ -16,7 +16,7 @@ A curated list of **121 open-source macOS applications** — native Mac apps plu
 - [🔒 Security & Privacy](#security-privacy) (10)
 - [💻 Terminal & System](#terminal-system) (13)
 - [📝 Notes & Knowledge](#notes-knowledge) (7)
-- [💬 Communication](#communication) (6)
+- [💬 Communication](#communication) (7)
 - [🌐 Browsers](#browsers) (8)
 - [Notable exclusions](#notable-exclusions)
 - [Documentation](#documentation)
@@ -173,6 +173,8 @@ Note-taking, PKM, and outliners.
 ## 💬 Communication
 
 Chat, email, and messaging clients.
+
+- **[Alook](https://github.com/alookai/alook)** — Team chat where people and coding agents collaborate in shared rooms. [`Apache-2.0`](https://github.com/alookai/alook/blob/main/LICENSE) · [website](https://alook.ai)
 
 - **[Element](https://github.com/element-hq/element-desktop)** *(maintenance)* — Matrix chat client with E2E encryption and bridging. [`AGPL-3.0`](https://github.com/element-hq/element-desktop) · [website](https://element.io)
 - **[Signal](https://github.com/signalapp/Signal-Desktop)** — Private messenger with E2E encryption by default. [`AGPL-3.0`](https://github.com/signalapp/Signal-Desktop) · [website](https://signal.org/download)
