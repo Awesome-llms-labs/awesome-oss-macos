@@ -1571,5 +1571,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/minbrowser/min",
     "status": "active"
+  },
+  {
+    "name": "Alook",
+    "repo_url": "https://github.com/alookai/alook",
+    "homepage": "https://alook.ai",
+    "description": "Team chat where people and coding agents collaborate in shared rooms.",
+    "license": "Apache-2.0",
+    "category": "communication",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/alookai/alook/blob/main/LICENSE",
+    "status": "active"
   }
 ]
