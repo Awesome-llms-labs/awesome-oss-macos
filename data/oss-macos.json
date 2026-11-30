@@ -1571,5 +1571,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/minbrowser/min",
     "status": "active"
+  },
+  {
+    "name": "Gunkata",
+    "repo_url": "https://github.com/mikecerisano/gunkata",
+    "homepage": "https://mikecerisano.github.io/gunkata/",
+    "description": "Installs custom Pistol Whip levels on Quest and includes an AI-assisted level builder.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/mikecerisano/gunkata/blob/main/LICENSE",
+    "status": "active"
   }
 ]
