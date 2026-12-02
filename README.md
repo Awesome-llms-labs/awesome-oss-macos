@@ -65,7 +65,7 @@ Window management, clipboard managers, automation, and text expansion.
 
 Menu-bar tools, system tweaks, input customization, and archivers.
 
-- **[Gunkata](https://github.com/mikecerisano/gunkata)** — Installs custom Pistol Whip levels on Quest and includes an AI-assisted level builder. [`MIT`](https://github.com/mikecerisano/gunkata/blob/main/LICENSE) · [website](https://mikecerisano.github.io/gunkata/)
+- **[Gunkata](https://github.com/GunkataMod/gunkata)** — Installs custom Pistol Whip levels on Quest and includes an AI-assisted level builder. [`MIT`](https://github.com/GunkataMod/gunkata/blob/main/LICENSE) · [website](https://gunkatamod.github.io/gunkata/)
 
 - **[Stats](https://github.com/exelban/stats)** 🍎 — Menu-bar system monitor: CPU, memory, disks, network, sensors, battery. [`MIT`](https://github.com/exelban/stats/blob/HEAD/LICENSE) · [website](https://mac-stats.com)
 - **[Hidden Bar](https://github.com/dwarvesf/hidden)** 🍎 — Hide menu-bar icons behind a toggleable separator. [`MIT`](https://github.com/dwarvesf/hidden) · [website](https://d.foundation/opensource)
