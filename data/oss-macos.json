@@ -364,6 +364,19 @@
     "status": "active"
   },
   {
+    "name": "Plainsay",
+    "repo_url": "https://github.com/conrader/plainsay",
+    "homepage": "https://plainsay.app",
+    "description": "Menu-bar dictation with on-device Whisper and Parakeet.",
+    "license": "MIT",
+    "category": "productivity",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/conrader/plainsay/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Stats",
     "repo_url": "https://github.com/exelban/stats",
     "homepage": "https://mac-stats.com",
