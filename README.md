@@ -1,16 +1,16 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **121 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **122 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata.
 
-- ✅ **121/121** licenses verified from official sources
-- 🍎 **48** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **122/122** licenses verified from official sources
+- 🍎 **49** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 ## Contents
 
 - [🛠️ Developer Tools](#developer-tools) (16)
 - [⚡ Productivity](#productivity) (12)
-- [🧰 Utilities](#utilities) (24)
+- [🧰 Utilities](#utilities) (25)
 - [🎬 Media](#media) (17)
 - [🎨 Design](#design) (8)
 - [🔒 Security & Privacy](#security-privacy) (10)
@@ -64,6 +64,8 @@ Window management, clipboard managers, automation, and text expansion.
 ## 🧰 Utilities
 
 Menu-bar tools, system tweaks, input customization, and archivers.
+
+- **[GlowInk](https://github.com/priyanshu091/GlowInk)** 🍎 — Native macOS screen annotation with temporary glowing ink and an adjustable shared fade. [`MIT`](https://github.com/priyanshu091/GlowInk/blob/main/LICENSE) · [website](https://priyanshu091.github.io/GlowInk/)
 
 - **[Stats](https://github.com/exelban/stats)** 🍎 — Menu-bar system monitor: CPU, memory, disks, network, sensors, battery. [`MIT`](https://github.com/exelban/stats/blob/HEAD/LICENSE) · [website](https://mac-stats.com)
 - **[Hidden Bar](https://github.com/dwarvesf/hidden)** 🍎 — Hide menu-bar icons behind a toggleable separator. [`MIT`](https://github.com/dwarvesf/hidden) · [website](https://d.foundation/opensource)

@@ -1571,5 +1571,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/minbrowser/min",
     "status": "active"
+  },
+  {
+    "name": "GlowInk",
+    "repo_url": "https://github.com/priyanshu091/GlowInk",
+    "homepage": "https://priyanshu091.github.io/GlowInk/",
+    "description": "Native macOS screen annotation with temporary glowing ink and an adjustable shared fade.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/priyanshu091/GlowInk/blob/main/LICENSE",
+    "status": "active"
   }
 ]
