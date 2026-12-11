@@ -364,6 +364,19 @@
     "status": "active"
   },
   {
+    "name": "Orkas",
+    "repo_url": "https://github.com/Orkas-AI/Orkas",
+    "homepage": "https://orkas.ai/?source=gh_ossmacos",
+    "description": "Desktop workspace for coordinating AI agents on research, writing, and files within a project.",
+    "license": "MIT",
+    "category": "productivity",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/Orkas-AI/Orkas/blob/811f917f28eae68ab19bb7798d5141ec985feb75/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Stats",
     "repo_url": "https://github.com/exelban/stats",
     "homepage": "https://mac-stats.com",
