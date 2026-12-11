@@ -1571,5 +1571,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/minbrowser/min",
     "status": "active"
+  },
+  {
+    "name": "Hey Mac",
+    "repo_url": "https://github.com/iharshitmaurya/HeyMac",
+    "homepage": "https://heymacapp.com/",
+    "description": "Face-unlock and app-lock utility for macOS.",
+    "license": "MIT",
+    "category": "security-privacy",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/iharshitmaurya/HeyMac/blob/main/LICENSE",
+    "status": "active"
   }
 ]
