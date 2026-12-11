@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **121 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **122 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Entries link to their source repositories, with licenses verified against official files or metadata (last full audit: 2026-09-30).
 
-- ✅ **121/121** licenses verified from official sources
-- 🍎 **48** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **122/122** licenses verified from official sources
+- 🍎 **49** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 ## Contents
@@ -13,7 +13,7 @@ A curated list of **121 open-source macOS applications** — native Mac apps plu
 - [🧰 Utilities](#utilities) (24)
 - [🎬 Media](#media) (17)
 - [🎨 Design](#design) (8)
-- [🔒 Security & Privacy](#security-privacy) (10)
+- [🔒 Security & Privacy](#security-privacy) (11)
 - [💻 Terminal & System](#terminal-system) (13)
 - [📝 Notes & Knowledge](#notes-knowledge) (7)
 - [💬 Communication](#communication) (6)
@@ -139,6 +139,7 @@ Password managers, firewalls, and system integrity tools.
 - **[WireGuard](https://github.com/WireGuard/wireguard-apple)** 🍎 *(maintenance)* — Fast, modern VPN protocol with an official Apple-platform app. [`MIT`](https://github.com/WireGuard/wireguard-apple) · [website](https://www.wireguard.com)
 - **[OverSight](https://github.com/objective-see/OverSight)** 🍎 — Monitors your Mac's mic and webcam, alerting you when they are accessed. [`GPL-3.0`](https://github.com/objective-see/OverSight/blob/main/LICENSE.md) · [website](https://github.com/objective-see/OverSight)
 - **[MacPass](https://github.com/mstarke/MacPass)** 🍎 — Native macOS KeePass-compatible password manager. [`GPL-3.0`](https://github.com/mstarke/MacPass/blob/master/LICENSE.txt) · [website](https://macpass.app/)
+- **[Hey Mac](https://github.com/iharshitmaurya/HeyMac)** 🍎 — Face-unlock and app-lock utility for macOS. [`MIT`](https://github.com/iharshitmaurya/HeyMac/blob/main/LICENSE) · [website](https://heymacapp.com/)
 
 ## 💻 Terminal & System
 
