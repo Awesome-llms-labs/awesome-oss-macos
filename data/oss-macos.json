@@ -364,6 +364,19 @@
     "status": "active"
   },
   {
+    "name": "Vent",
+    "repo_url": "https://github.com/Fallet666/vent",
+    "homepage": "",
+    "description": "Menu-bar fan control with a temperature target and visual alerts for high fan speeds.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/Fallet666/vent/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Stats",
     "repo_url": "https://github.com/exelban/stats",
     "homepage": "https://mac-stats.com",
