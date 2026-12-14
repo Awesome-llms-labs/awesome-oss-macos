@@ -1571,5 +1571,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/minbrowser/min",
     "status": "active"
+  },
+  {
+    "name": "Atlas Care Core",
+    "repo_url": "https://github.com/AI-Labz-AI/atlas-care-core",
+    "homepage": "",
+    "description": "Read-only Terminal diagnostic that explains CPU, memory pressure, swap, and storage when a Mac feels slow, and does not change the Mac.",
+    "license": "MIT",
+    "category": "terminal-system",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/AI-Labz-AI/atlas-care-core/blob/main/LICENSE",
+    "status": "active"
   }
 ]
