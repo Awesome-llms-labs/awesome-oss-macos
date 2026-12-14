@@ -338,6 +338,19 @@
     "status": "active"
   },
   {
+    "name": "Daylanes",
+    "repo_url": "https://github.com/DomenicoDD/Daylanes",
+    "homepage": "https://daylanes.app/",
+    "description": "Local time tracker that separates personal work and coding agent sessions in client reports.",
+    "license": "MIT",
+    "category": "productivity",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/DomenicoDD/Daylanes/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Super Productivity",
     "repo_url": "https://github.com/johannesjo/super-productivity",
     "homepage": "https://super-productivity.com",
