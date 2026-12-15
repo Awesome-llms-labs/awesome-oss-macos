@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **121 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **122 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **121/121** licenses verified from official sources
-- 🍎 **48** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **122/122** licenses verified from official sources
+- 🍎 **49** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 ## Contents
@@ -11,7 +11,7 @@ A curated list of **121 open-source macOS applications** — native Mac apps plu
 - [🛠️ Developer Tools](#developer-tools) (16)
 - [⚡ Productivity](#productivity) (12)
 - [🧰 Utilities](#utilities) (24)
-- [🎬 Media](#media) (17)
+- [🎬 Media](#media) (18)
 - [🎨 Design](#design) (8)
 - [🔒 Security & Privacy](#security-privacy) (10)
 - [💻 Terminal & System](#terminal-system) (13)
@@ -97,6 +97,7 @@ Players, editors, converters, and audio/video tooling.
 - **[IINA](https://github.com/iina/iina)** 🍎 — Modern native Mac media player built on mpv. [`GPL-3.0`](https://github.com/iina/iina) · [website](https://iina.io)
 - **[VLC](https://github.com/videolan/vlc)** — The ubiquitous plays-everything media player. [`GPL-2.0`](https://github.com/videolan/vlc) · [website](https://www.videolan.org/vlc)
 - **[mpv](https://github.com/mpv-player/mpv)** — Minimal, scriptable, high-quality media player and library. [`GPL-2.0-or-later`](https://github.com/mpv-player/mpv/blob/HEAD/LICENSE.GPL) · [website](https://mpv.io)
+- **[BitMatch](https://github.com/BitmatchApp/Bitmatch) 🍎 — Copies camera cards to multiple drives and verifies each backup with SHA-256 by default. [`MIT`](https://github.com/BitmatchApp/Bitmatch/blob/main/LICENSE) · [website](https://bitmatchapp.github.io/)
 - **[HandBrake](https://github.com/HandBrake/HandBrake)** — Convert video between formats, with presets for every device. [`GPL-2.0`](https://github.com/HandBrake/HandBrake/blob/HEAD/LICENSE) · [website](https://handbrake.fr)
 - **[OBS Studio](https://github.com/obsproject/obs-studio)** — Free live-streaming and screen-recording studio. [`GPL-2.0`](https://github.com/obsproject/obs-studio) · [website](https://obsproject.com)
 - **[Audacity](https://github.com/audacity/audacity)** — Multi-track audio recording and editing. [`GPL-3.0`](https://github.com/audacity/audacity/blob/HEAD/LICENSE.txt) · [website](https://www.audacityteam.org)
