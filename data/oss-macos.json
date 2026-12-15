@@ -208,6 +208,19 @@
     "status": "active"
   },
   {
+    "name": "Buildlume",
+    "repo_url": "https://github.com/YamBN/iOSBuildManager",
+    "homepage": "https://yambn.github.io/iOSBuildManager/",
+    "description": "Native macOS app for building Xcode projects, packaging iOS and Mac apps, and automating builds.",
+    "license": "MIT",
+    "category": "developer-tools",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/YamBN/iOSBuildManager/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Rectangle",
     "repo_url": "https://github.com/rxhanson/Rectangle",
     "homepage": "https://rectangleapp.com",
