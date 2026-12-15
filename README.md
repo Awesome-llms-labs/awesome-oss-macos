@@ -43,7 +43,7 @@ Editors, package managers, database GUIs, and dev utilities.
 - **[MacPorts](https://github.com/macports/macports-base)** 🍎 — Package manager providing a large collection of open-source ports for macOS. [`BSD-3-Clause`](https://github.com/macports/macports-base/blob/master/LICENSE) · [website](https://www.macports.org/)
 - **[mas](https://github.com/mas-cli/mas)** 🍎 — Mac App Store command-line interface. [`MIT`](https://github.com/mas-cli/mas/blob/main/LICENSE) · [website](https://github.com/mas-cli/mas)
 - **[nix-darwin](https://github.com/LnL7/nix-darwin)** 🍎 — Manage your macOS system configuration using Nix. [`MIT`](https://github.com/nix-darwin/nix-darwin/blob/master/LICENSE) · [website](https://nix-darwin.org)
-- **[Buildlume](https://github.com/YamBN/iOSBuildManager)** 🍎 — Native macOS app for building Xcode projects, packaging iOS and Mac apps, and automating builds. [`MIT`](https://github.com/YamBN/iOSBuildManager/blob/main/LICENSE) · [website](https://yambn.github.io/iOSBuildManager/)
+- **[Buildlume](https://github.com/YamBN/Buildlume)** 🍎 — Native macOS app for building Xcode projects, packaging iOS and Mac apps, and automating builds. [`MIT`](https://github.com/YamBN/Buildlume/blob/main/LICENSE) · [website](https://yambn.github.io/Buildlume/)
 
 ## ⚡ Productivity
 
