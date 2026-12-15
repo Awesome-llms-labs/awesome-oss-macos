@@ -209,15 +209,15 @@
   },
   {
     "name": "Buildlume",
-    "repo_url": "https://github.com/YamBN/iOSBuildManager",
-    "homepage": "https://yambn.github.io/iOSBuildManager/",
+    "repo_url": "https://github.com/YamBN/Buildlume",
+    "homepage": "https://yambn.github.io/Buildlume/",
     "description": "Native macOS app for building Xcode projects, packaging iOS and Mac apps, and automating builds.",
     "license": "MIT",
     "category": "developer-tools",
     "macos_native": true,
     "last_commit_verified": true,
     "oss_verified": true,
-    "source_url": "https://github.com/YamBN/iOSBuildManager/blob/main/LICENSE",
+    "source_url": "https://github.com/YamBN/Buildlume/blob/main/LICENSE",
     "status": "active"
   },
   {
