@@ -6,6 +6,8 @@ A curated list of **135 open-source macOS applications** — native Mac apps plu
 - 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
+> Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
+
 ## Contents
 
 - [🛠️ Developer Tools](#developer-tools) (17)
