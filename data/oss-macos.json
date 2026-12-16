@@ -221,6 +221,19 @@
     "status": "active"
   },
   {
+    "name": "MLX Stack",
+    "repo_url": "https://github.com/mukhanov/mlx-stack",
+    "homepage": "https://mukhanov.github.io/mlx-stack/",
+    "description": "Native menu-bar app that runs local MLX and GGUF models and serves them to coding agents over localhost OpenAI- and Anthropic-compatible APIs.",
+    "license": "MIT",
+    "category": "developer-tools",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/mukhanov/mlx-stack/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Rectangle",
     "repo_url": "https://github.com/rxhanson/Rectangle",
     "homepage": "https://rectangleapp.com",

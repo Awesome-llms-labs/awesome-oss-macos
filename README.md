@@ -1,14 +1,14 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **135 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **136 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **135/135** licenses verified from official sources
-- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **136/136** licenses verified from official sources
+- 🍎 **62** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 ## Contents
 
-- [🛠️ Developer Tools](#developer-tools) (17)
+- [🛠️ Developer Tools](#developer-tools) (18)
 - [⚡ Productivity](#productivity) (16)
 - [🧰 Utilities](#utilities) (27)
 - [🎬 Media](#media) (20)
@@ -44,7 +44,7 @@ Editors, package managers, database GUIs, and dev utilities.
 - **[mas](https://github.com/mas-cli/mas)** 🍎 — Mac App Store command-line interface. [`MIT`](https://github.com/mas-cli/mas/blob/main/LICENSE) · [website](https://github.com/mas-cli/mas)
 - **[nix-darwin](https://github.com/LnL7/nix-darwin)** 🍎 — Manage your macOS system configuration using Nix. [`MIT`](https://github.com/nix-darwin/nix-darwin/blob/master/LICENSE) · [website](https://nix-darwin.org)
 - **[Buildlume](https://github.com/YamBN/Buildlume)** 🍎 — Native macOS app for building Xcode projects, packaging iOS and Mac apps, and automating builds. [`MIT`](https://github.com/YamBN/Buildlume/blob/main/LICENSE) · [website](https://yambn.github.io/Buildlume/)
-
+- **[MLX Stack](https://github.com/mukhanov/mlx-stack)** 🍎 — Native menu-bar app that runs local MLX and GGUF models and serves them to coding agents over OpenAI- and Anthropic-compatible localhost APIs. [`MIT`](https://github.com/mukhanov/mlx-stack/blob/HEAD/LICENSE) · [website](https://mukhanov.github.io/mlx-stack/)
 ## ⚡ Productivity
 
 Window management, clipboard managers, automation, text expansion, and dictation.
