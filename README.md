@@ -231,6 +231,7 @@ Popular Mac apps deliberately left out because they are not open source, even th
 - [macOS native vs Electron](docs/macos-native-vs-electron.md)
 - [Licenses explained](docs/licenses-explained.md)
 - [Glossary](docs/glossary.md)
+- [Status changes](docs/status-changes.md)
 
 ## Contributing
 
