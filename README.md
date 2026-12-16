@@ -1,20 +1,20 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **121 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **135 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **121/121** licenses verified from official sources
-- 🍎 **48** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **135/135** licenses verified from official sources
+- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 ## Contents
 
-- [🛠️ Developer Tools](#developer-tools) (16)
-- [⚡ Productivity](#productivity) (12)
-- [🧰 Utilities](#utilities) (24)
-- [🎬 Media](#media) (17)
-- [🎨 Design](#design) (8)
-- [🔒 Security & Privacy](#security-privacy) (10)
-- [💻 Terminal & System](#terminal-system) (13)
+- [🛠️ Developer Tools](#developer-tools) (17)
+- [⚡ Productivity](#productivity) (16)
+- [🧰 Utilities](#utilities) (27)
+- [🎬 Media](#media) (20)
+- [🎨 Design](#design) (9)
+- [🔒 Security & Privacy](#security-privacy) (11)
+- [💻 Terminal & System](#terminal-system) (14)
 - [📝 Notes & Knowledge](#notes-knowledge) (7)
 - [💬 Communication](#communication) (6)
 - [🌐 Browsers](#browsers) (8)
@@ -43,10 +43,11 @@ Editors, package managers, database GUIs, and dev utilities.
 - **[MacPorts](https://github.com/macports/macports-base)** 🍎 — Package manager providing a large collection of open-source ports for macOS. [`BSD-3-Clause`](https://github.com/macports/macports-base/blob/master/LICENSE) · [website](https://www.macports.org/)
 - **[mas](https://github.com/mas-cli/mas)** 🍎 — Mac App Store command-line interface. [`MIT`](https://github.com/mas-cli/mas/blob/main/LICENSE) · [website](https://github.com/mas-cli/mas)
 - **[nix-darwin](https://github.com/LnL7/nix-darwin)** 🍎 — Manage your macOS system configuration using Nix. [`MIT`](https://github.com/nix-darwin/nix-darwin/blob/master/LICENSE) · [website](https://nix-darwin.org)
+- **[Buildlume](https://github.com/YamBN/Buildlume)** 🍎 — Native macOS app for building Xcode projects, packaging iOS and Mac apps, and automating builds. [`MIT`](https://github.com/YamBN/Buildlume/blob/main/LICENSE) · [website](https://yambn.github.io/Buildlume/)
 
 ## ⚡ Productivity
 
-Window management, clipboard managers, automation, and text expansion.
+Window management, clipboard managers, automation, text expansion, and dictation.
 
 - **[Rectangle](https://github.com/rxhanson/Rectangle)** 🍎 — Move and resize windows with keyboard shortcuts and snap areas. [`MIT`](https://github.com/rxhanson/Rectangle/blob/HEAD/LICENSE) · [website](https://rectangleapp.com)
 - **[AltTab](https://github.com/lwouis/alt-tab-macos)** 🍎 — Windows-style Alt-Tab switcher with live window thumbnails. [`GPL-3.0`](https://github.com/lwouis/alt-tab-macos) · [website](https://alt-tab.app)
@@ -58,13 +59,19 @@ Window management, clipboard managers, automation, and text expansion.
 - **[AeroSpace](https://github.com/nikitabobko/AeroSpace)** 🍎 — i3-like tiling window manager for macOS. [`MIT`](https://github.com/nikitabobko/AeroSpace/blob/main/LICENSE.txt) · [website](https://nikitabobko.github.io/AeroSpace/guide)
 - **[Cerebro](https://github.com/cerebroapp/cerebro)** — Open-source launcher to improve productivity and efficiency. [`MIT`](https://github.com/cerebroapp/cerebro/blob/master/LICENSE) · [website](https://www.cerebroapp.com/)
 - **[CopyQ](https://github.com/hluk/copyq)** — Clipboard manager with advanced features. [`GPL-3.0`](https://github.com/hluk/CopyQ/blob/master/LICENSE) · [website](https://github.com/hluk/copyq)
+- **[Daylanes](https://github.com/DomenicoDD/Daylanes)** 🍎 — Local time tracker that separates personal work and coding agent sessions in client reports. [`MIT`](https://github.com/DomenicoDD/Daylanes/blob/main/LICENSE) · [website](https://daylanes.app/)
 - **[Super Productivity](https://github.com/johannesjo/super-productivity)** — Advanced todo list with timeboxing, time tracking, and Jira/GitHub integrations. [`MIT`](https://github.com/super-productivity/super-productivity/blob/master/LICENSE) · [website](https://super-productivity.com)
 - **[Stretchly](https://github.com/hovancik/stretchly)** — Break-time reminder app. [`BSD-2-Clause`](https://github.com/hovancik/stretchly/blob/trunk/LICENSE) · [website](https://hovancik.net/stretchly)
+- **[Plainsay](https://github.com/conrader/plainsay)** 🍎 — Menu-bar dictation with on-device Whisper and Parakeet. [`MIT`](https://github.com/conrader/plainsay/blob/main/LICENSE) · [website](https://plainsay.app)
+- **[Open Contexts](https://github.com/zshnb/open-contexts)** 🍎 — Switch between individual Mac windows by title and save window groups. [`Apache-2.0`](https://github.com/zshnb/open-contexts/blob/main/LICENSE) · [website](https://opencontexts.app/)
+- **[Talis](https://github.com/viowai/7viow-talis)** 🍎 — Native prompt editor with guided follow-up questions and reusable instruction templates. [`Apache-2.0`](https://github.com/viowai/7viow-talis/blob/main/LICENSE)
 
 ## 🧰 Utilities
 
 Menu-bar tools, system tweaks, input customization, and archivers.
 
+- **[Vent](https://github.com/Fallet666/vent)** 🍎 — Menu-bar fan control with a temperature target and visual alerts for high fan speeds. [`MIT`](https://github.com/Fallet666/vent/blob/main/LICENSE)
+- **[GlowInk](https://github.com/priyanshu091/GlowInk)** 🍎 — Native macOS screen annotation with temporary glowing ink and an adjustable shared fade. [`MIT`](https://github.com/priyanshu091/GlowInk/blob/main/LICENSE) · [website](https://priyanshu091.github.io/GlowInk/)
 - **[Stats](https://github.com/exelban/stats)** 🍎 — Menu-bar system monitor: CPU, memory, disks, network, sensors, battery. [`MIT`](https://github.com/exelban/stats/blob/HEAD/LICENSE) · [website](https://mac-stats.com)
 - **[Hidden Bar](https://github.com/dwarvesf/hidden)** 🍎 — Hide menu-bar icons behind a toggleable separator. [`MIT`](https://github.com/dwarvesf/hidden) · [website](https://d.foundation/opensource)
 - **[Ice](https://github.com/jordanbaird/Ice)** 🍎 *(maintenance)* — Powerful menu-bar manager: hide icons, reorder, multiple bars. [`GPL-3.0`](https://github.com/jordanbaird/Ice) · [website](https://icemenubar.app)
@@ -89,6 +96,7 @@ Menu-bar tools, system tweaks, input customization, and archivers.
 - **[Scroll Reverser](https://github.com/pilotmoon/Scroll-Reverser)** 🍎 — Reverse scroll direction independently per device (mouse vs. trackpad). [`Apache-2.0`](https://github.com/pilotmoon/Scroll-Reverser/blob/HEAD/LICENSE) · [website](https://pilotmoon.com/scrollreverser/)
 - **[Latest](https://github.com/mangerlahn/Latest)** 🍎 — Small utility that notifies you about updates to the apps you use. [`GPL-3.0`](https://github.com/mangerlahn/Latest/blob/main/LICENSE.md) · [website](https://max.codes/latest)
 - **[OpenMTP](https://github.com/ganeshrvel/openMTP)** — Advanced Android file-transfer application for macOS. [`MIT`](https://github.com/ganeshrvel/openmtp/blob/master/LICENSE) · [website](https://openmtp.ganeshrvel.com)
+- **[Pokelet](https://github.com/smcnab1/pokelet)** 🍎 — Native animated cursor characters with click effects and optional sounds. [`MIT`](https://github.com/smcnab1/pokelet/blob/main/LICENSE) · [website](https://smcnab1.github.io/pokelet/)
 
 ## 🎬 Media
 
@@ -107,10 +115,13 @@ Players, editors, converters, and audio/video tooling.
 - **[Shotcut](https://github.com/mltframework/shotcut)** — Cross-platform, open-source video editor. [`GPL-3.0`](https://github.com/mltframework/shotcut/blob/master/COPYING) · [website](https://www.shotcut.org)
 - **[Subler](https://github.com/sublerapp/subler)** 🍎 — MP4 muxer and metadata editor for macOS. [`GPL-2.0`](https://github.com/sublerapp/subler) · [website](https://subler.org)
 - **[Gifski](https://github.com/sindresorhus/Gifski)** 🍎 — Convert videos to high-quality GIFs on your Mac. [`MIT`](https://github.com/sindresorhus/Gifski/blob/main/license) · [website](https://sindresorhus.com/gifski)
+- **[Any2WebP](https://github.com/ixiehao/Any2WebP)** — Batch convert images to WebP or GIF and create animations from stills or video clips. [`MIT`](https://github.com/ixiehao/Any2WebP/blob/HEAD/LICENSE) · [website](https://ixiehao.github.io/Any2WebP/)
 - **[Picard](https://github.com/metabrainz/picard)** — Cross-platform music tagger powered by the MusicBrainz database. [`GPL-2.0`](https://github.com/metabrainz/picard/blob/master/COPYING.txt) · [website](https://picard.musicbrainz.org)
 - **[Background Music](https://github.com/kyleneideck/BackgroundMusic)** 🍎 — macOS audio utility: per-app volumes, auto-pause, and system-audio recording. [`GPL-2.0`](https://github.com/kyleneideck/BackgroundMusic/blob/master/LICENSE) · [website](https://github.com/kyleneideck/BackgroundMusic)
 - **[SwitchAudioSource](https://github.com/deweller/switchaudio-osx)** 🍎 — Change the macOS audio source from the command line. [`MIT`](https://github.com/deweller/switchaudio-osx/blob/master/license.txt) · [website](https://github.com/deweller/switchaudio-osx)
 - **[Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)** — Games launcher for GOG, Amazon, and Epic Games on Linux, Windows, and macOS. [`GPL-3.0`](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/blob/main/COPYING) · [website](https://heroicgameslauncher.com)
+- **[ShotMap](https://github.com/ixiehao/ShotMap)** 🍎 — Native video storyboard generator with automatic and manual frame selection and PNG/JPG export. [`MIT`](https://github.com/ixiehao/ShotMap/blob/main/LICENSE) · [website](https://ixiehao.github.io/ShotMap/)
+- **[MP4Flow](https://github.com/ixiehao/MP4Flow)** 🍎 — Native FFmpeg front end for batch MP4 conversion, trimming, cropping, rotating, and merging. [`MIT`](https://github.com/ixiehao/MP4Flow/blob/main/LICENSE) · [website](https://ixiehao.github.io/MP4Flow/en/)
 
 ## 🎨 Design
 
@@ -124,6 +135,7 @@ Players, editors, converters, and audio/video tooling.
 - **[RawTherapee](https://github.com/RawTherapee/RawTherapee)** — Cross-platform RAW photo processor. [`GPL-3.0`](https://github.com/RawTherapee/RawTherapee) · [website](https://rawtherapee.com)
 - **[draw.io Desktop](https://github.com/jgraph/drawio-desktop)** — Offline diagramming and whiteboarding app. [`GPL-3.0`](https://github.com/jgraph/drawio-desktop) · [website](https://www.diagrams.net)
 - **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** — Parametric 3D CAD modeler for product design and engineering. [`LGPL-2.1`](https://github.com/FreeCAD/FreeCAD) · [website](https://www.freecad.org)
+- **[LumaView](https://github.com/ixiehao/LumaView)** 🍎 — Native image viewer for folder browsing, EXIF inspection, and multipage PDFs. [`MIT`](https://github.com/ixiehao/LumaView/blob/main/LICENSE) · [website](https://ixiehao.github.io/LumaView/en/)
 
 ## 🔒 Security & Privacy
 
@@ -139,6 +151,7 @@ Password managers, firewalls, and system integrity tools.
 - **[WireGuard](https://github.com/WireGuard/wireguard-apple)** 🍎 *(maintenance)* — Fast, modern VPN protocol with an official Apple-platform app. [`MIT`](https://github.com/WireGuard/wireguard-apple) · [website](https://www.wireguard.com)
 - **[OverSight](https://github.com/objective-see/OverSight)** 🍎 — Monitors your Mac's mic and webcam, alerting you when they are accessed. [`GPL-3.0`](https://github.com/objective-see/OverSight/blob/main/LICENSE.md) · [website](https://github.com/objective-see/OverSight)
 - **[MacPass](https://github.com/mstarke/MacPass)** 🍎 — Native macOS KeePass-compatible password manager. [`GPL-3.0`](https://github.com/mstarke/MacPass/blob/master/LICENSE.txt) · [website](https://macpass.app/)
+- **[Hey Mac](https://github.com/iharshitmaurya/HeyMac)** 🍎 — Face-unlock and app-lock utility for macOS. [`MIT`](https://github.com/iharshitmaurya/HeyMac/blob/main/LICENSE) · [website](https://heymacapp.com/)
 
 ## 💻 Terminal & System
 
@@ -151,6 +164,7 @@ Terminals, shells, tiling window managers, and CLI power tools.
 - **[Ghostty](https://github.com/ghostty-org/ghostty)** — Fast native-feeling terminal focused on simplicity. [`MIT`](https://github.com/ghostty-org/ghostty) · [website](https://ghostty.org)
 - **[Yabai](https://github.com/asmvik/yabai)** 🍎 — Tiling window manager for macOS — scriptable and fast. [`MIT`](https://github.com/asmvik/yabai) · [website](https://github.com/asmvik/yabai)
 - **[Amethyst](https://github.com/ianyh/Amethyst)** 🍎 — Automatic tiling window manager with multiple layouts. [`MIT`](https://github.com/ianyh/Amethyst) · [website](https://ianyh.com/amethyst/)
+- **[ezNTFS](https://github.com/ixiehao/ezNTFS)** 🍎 — Mount external NTFS drives for read and write access with macFUSE and NTFS-3G. [`MIT`](https://github.com/ixiehao/ezNTFS/blob/HEAD/LICENSE) · [website](https://ixiehao.github.io/ezNTFS/)
 - **[Starship](https://github.com/starship/starship)** — Minimal, fast, customizable shell prompt for any shell. [`ISC`](https://github.com/starship/starship) · [website](https://starship.rs)
 - **[fzf](https://github.com/junegunn/fzf)** — Fuzzy finder for the command line: files, history, processes. [`MIT`](https://github.com/junegunn/fzf) · [website](https://junegunn.github.io/fzf/)
 - **[ripgrep](https://github.com/BurntSushi/ripgrep)** — Blazing-fast recursive search — a modern grep. [`Unlicense`](https://github.com/BurntSushi/ripgrep) · [website](https://github.com/BurntSushi/ripgrep)
