@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **135 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **136 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **135/135** licenses verified from official sources
-- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **136/136** licenses verified from official sources
+- 🍎 **62** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 > Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
@@ -19,7 +19,7 @@ A curated list of **135 open-source macOS applications** — native Mac apps plu
 - [💻 Terminal & System](#terminal-system) (14)
 - [📝 Notes & Knowledge](#notes-knowledge) (7)
 - [💬 Communication](#communication) (6)
-- [🌐 Browsers](#browsers) (8)
+- [🌐 Browsers](#browsers) (9)
 - [Notable exclusions](#notable-exclusions)
 - [Documentation](#documentation)
 - [Contributing](#contributing)
@@ -209,6 +209,7 @@ Web browsers for every philosophy.
 - **[qutebrowser](https://github.com/qutebrowser/qutebrowser)** — Keyboard-driven, Vim-like minimal browser. [`GPL-3.0`](https://github.com/qutebrowser/qutebrowser) · [website](https://www.qutebrowser.org/)
 - **[Floorp](https://github.com/Floorp-Projects/Floorp)** — Advanced, customizable Firefox derivative. [`MPL-2.0`](https://github.com/Floorp-Projects/Floorp/blob/main/LICENSE) · [website](https://floorp.app)
 - **[Min](https://github.com/minbrowser/min)** — Fast, minimal browser that protects your privacy. [`Apache-2.0`](https://github.com/minbrowser/min/blob/master/LICENSE.txt) · [website](https://minbrowser.org/)
+- **[Cam](https://github.com/cam-browser/cam-browser)** 🍎 — Native Swift browser for macOS 26 with Liquid Glass windows, ad and tracker blocking, and an optional on-device AI helper. [`MPL-2.0`](https://github.com/cam-browser/cam-browser/blob/HEAD/LICENSE)
 
 ## Notable exclusions
 
