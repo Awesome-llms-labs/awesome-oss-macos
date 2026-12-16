@@ -208,6 +208,19 @@
     "status": "active"
   },
   {
+    "name": "Buildlume",
+    "repo_url": "https://github.com/YamBN/Buildlume",
+    "homepage": "https://yambn.github.io/Buildlume/",
+    "description": "Native macOS app for building Xcode projects, packaging iOS and Mac apps, and automating builds.",
+    "license": "MIT",
+    "category": "developer-tools",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/YamBN/Buildlume/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Rectangle",
     "repo_url": "https://github.com/rxhanson/Rectangle",
     "homepage": "https://rectangleapp.com",
@@ -338,6 +351,19 @@
     "status": "active"
   },
   {
+    "name": "Daylanes",
+    "repo_url": "https://github.com/DomenicoDD/Daylanes",
+    "homepage": "https://daylanes.app/",
+    "description": "Local time tracker that separates personal work and coding agent sessions in client reports.",
+    "license": "MIT",
+    "category": "productivity",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/DomenicoDD/Daylanes/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Super Productivity",
     "repo_url": "https://github.com/johannesjo/super-productivity",
     "homepage": "https://super-productivity.com",
@@ -361,6 +387,58 @@
     "last_commit_verified": true,
     "oss_verified": true,
     "source_url": "https://github.com/hovancik/stretchly",
+    "status": "active"
+  },
+  {
+    "name": "Vent",
+    "repo_url": "https://github.com/Fallet666/vent",
+    "homepage": "",
+    "description": "Menu-bar fan control with a temperature target and visual alerts for high fan speeds.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/Fallet666/vent/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
+    "name": "Plainsay",
+    "repo_url": "https://github.com/conrader/plainsay",
+    "homepage": "https://plainsay.app",
+    "description": "Menu-bar dictation with on-device Whisper and Parakeet.",
+    "license": "MIT",
+    "category": "productivity",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/conrader/plainsay/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
+    "name": "Open Contexts",
+    "repo_url": "https://github.com/zshnb/open-contexts",
+    "homepage": "https://opencontexts.app/",
+    "description": "Switch between individual Mac windows by title and save window groups.",
+    "license": "Apache-2.0",
+    "category": "productivity",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/zshnb/open-contexts/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
+    "name": "Talis",
+    "repo_url": "https://github.com/viowai/7viow-talis",
+    "homepage": "",
+    "description": "Native prompt editor with guided follow-up questions and reusable instruction templates.",
+    "license": "Apache-2.0",
+    "category": "productivity",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/viowai/7viow-talis/blob/main/LICENSE",
     "status": "active"
   },
   {
@@ -676,6 +754,19 @@
     "status": "active"
   },
   {
+    "name": "Pokelet",
+    "repo_url": "https://github.com/smcnab1/pokelet",
+    "homepage": "https://smcnab1.github.io/pokelet/",
+    "description": "Native animated cursor characters with click effects and optional sounds.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/smcnab1/pokelet/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "IINA",
     "repo_url": "https://github.com/iina/iina",
     "homepage": "https://iina.io",
@@ -897,6 +988,32 @@
     "status": "active"
   },
   {
+    "name": "ShotMap",
+    "repo_url": "https://github.com/ixiehao/ShotMap",
+    "homepage": "https://ixiehao.github.io/ShotMap/",
+    "description": "Native video storyboard generator with automatic and manual frame selection and PNG/JPG export.",
+    "license": "MIT",
+    "category": "media",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/ixiehao/ShotMap/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
+    "name": "MP4Flow",
+    "repo_url": "https://github.com/ixiehao/MP4Flow",
+    "homepage": "https://ixiehao.github.io/MP4Flow/en/",
+    "description": "Native FFmpeg front end for batch MP4 conversion, trimming, cropping, rotating, and merging.",
+    "license": "MIT",
+    "category": "media",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/ixiehao/MP4Flow/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Blender",
     "repo_url": "https://github.com/blender/blender",
     "homepage": "https://www.blender.org",
@@ -998,6 +1115,19 @@
     "last_commit_verified": true,
     "oss_verified": true,
     "source_url": "https://github.com/FreeCAD/FreeCAD",
+    "status": "active"
+  },
+  {
+    "name": "LumaView",
+    "repo_url": "https://github.com/ixiehao/LumaView",
+    "homepage": "https://ixiehao.github.io/LumaView/en/",
+    "description": "Native image viewer for folder browsing, EXIF inspection, and multipage PDFs.",
+    "license": "MIT",
+    "category": "design",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/ixiehao/LumaView/blob/main/LICENSE",
     "status": "active"
   },
   {
@@ -1570,6 +1700,58 @@
     "last_commit_verified": true,
     "oss_verified": true,
     "source_url": "https://github.com/minbrowser/min",
+    "status": "active"
+  },
+  {
+    "name": "Hey Mac",
+    "repo_url": "https://github.com/iharshitmaurya/HeyMac",
+    "homepage": "https://heymacapp.com/",
+    "description": "Face-unlock and app-lock utility for macOS.",
+    "license": "MIT",
+    "category": "security-privacy",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/iharshitmaurya/HeyMac/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
+    "name": "GlowInk",
+    "repo_url": "https://github.com/priyanshu091/GlowInk",
+    "homepage": "https://priyanshu091.github.io/GlowInk/",
+    "description": "Native macOS screen annotation with temporary glowing ink and an adjustable shared fade.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/priyanshu091/GlowInk/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
+    "name": "Any2WebP",
+    "repo_url": "https://github.com/ixiehao/Any2WebP",
+    "homepage": "https://ixiehao.github.io/Any2WebP/",
+    "description": "Batch convert images to WebP or GIF and create animations from stills or video clips.",
+    "license": "MIT",
+    "category": "media",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/ixiehao/Any2WebP/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
+    "name": "ezNTFS",
+    "repo_url": "https://github.com/ixiehao/ezNTFS",
+    "homepage": "https://ixiehao.github.io/ezNTFS/",
+    "description": "Mount external NTFS drives for read and write access with macFUSE and NTFS-3G.",
+    "license": "MIT",
+    "category": "terminal-system",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/ixiehao/ezNTFS/blob/HEAD/LICENSE",
     "status": "active"
   }
 ]
