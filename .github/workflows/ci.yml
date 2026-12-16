@@ -6,6 +6,10 @@ on:
   pull_request:
   schedule:
     - cron: '0 7 1 * *'  # monthly link-rot check
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   links:
@@ -16,8 +20,13 @@ jobs:
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
+          # Authenticated GitHub requests avoid the anonymous rate limit on github.com links.
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # Retries, retry wait and accepted status codes (incl. 429/503) live in .lychee.toml.
           args: --config .lychee.toml --no-progress './**/*.md'
           fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   data:
     name: Validate data file
