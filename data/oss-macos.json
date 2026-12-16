@@ -196,7 +196,7 @@
   },
   {
     "name": "nix-darwin",
-    "repo_url": "https://github.com/LnL7/nix-darwin",
+    "repo_url": "https://github.com/nix-darwin/nix-darwin",
     "homepage": "https://nix-darwin.org",
     "description": "Manage your macOS system configuration using Nix.",
     "license": "MIT",
@@ -204,7 +204,7 @@
     "macos_native": true,
     "last_commit_verified": true,
     "oss_verified": true,
-    "source_url": "https://github.com/LnL7/nix-darwin",
+    "source_url": "https://github.com/nix-darwin/nix-darwin",
     "status": "active"
   },
   {
@@ -365,7 +365,7 @@
   },
   {
     "name": "Super Productivity",
-    "repo_url": "https://github.com/johannesjo/super-productivity",
+    "repo_url": "https://github.com/super-productivity/super-productivity",
     "homepage": "https://super-productivity.com",
     "description": "Advanced todo list with timeboxing, time tracking, and Jira/GitHub integrations.",
     "license": "MIT",
@@ -373,7 +373,7 @@
     "macos_native": false,
     "last_commit_verified": true,
     "oss_verified": true,
-    "source_url": "https://github.com/johannesjo/super-productivity",
+    "source_url": "https://github.com/super-productivity/super-productivity",
     "status": "active"
   },
   {
@@ -456,15 +456,15 @@
   },
   {
     "name": "Hidden Bar",
-    "repo_url": "https://github.com/dwarvesf/hidden",
-    "homepage": "https://d.foundation/opensource",
+    "repo_url": "https://github.com/consolelabs/hidden",
+    "homepage": "https://dwarves.foundation/opensource/",
     "description": "Hide menu-bar icons behind a toggleable separator.",
     "license": "MIT",
     "category": "utilities",
     "macos_native": true,
     "last_commit_verified": true,
     "oss_verified": true,
-    "source_url": "https://github.com/dwarvesf/hidden",
+    "source_url": "https://github.com/consolelabs/hidden",
     "status": "active"
   },
   {
@@ -495,7 +495,7 @@
   },
   {
     "name": "PeaZip",
-    "repo_url": "https://github.com/giorgiotani/PeaZip",
+    "repo_url": "https://github.com/peazip/PeaZip",
     "homepage": "https://peazip.github.io",
     "description": "Free archiver supporting 200+ formats, with encryption.",
     "license": "LGPL-3.0",
@@ -503,7 +503,7 @@
     "macos_native": false,
     "last_commit_verified": true,
     "oss_verified": true,
-    "source_url": "https://github.com/giorgiotani/PeaZip",
+    "source_url": "https://github.com/peazip/PeaZip",
     "status": "active"
   },
   {
@@ -1094,7 +1094,7 @@
   {
     "name": "draw.io Desktop",
     "repo_url": "https://github.com/jgraph/drawio-desktop",
-    "homepage": "https://www.diagrams.net",
+    "homepage": "https://www.drawio.com/",
     "description": "Offline diagramming and whiteboarding app.",
     "license": "GPL-3.0",
     "category": "design",
@@ -1249,7 +1249,7 @@
   },
   {
     "name": "MacPass",
-    "repo_url": "https://github.com/mstarke/MacPass",
+    "repo_url": "https://github.com/MacPass/MacPass",
     "homepage": "https://macpass.app/",
     "description": "Native macOS KeePass-compatible password manager.",
     "license": "GPL-3.0",
@@ -1257,7 +1257,7 @@
     "macos_native": true,
     "last_commit_verified": true,
     "oss_verified": true,
-    "source_url": "https://github.com/mstarke/MacPass",
+    "source_url": "https://github.com/MacPass/MacPass",
     "status": "active"
   },
   {
@@ -1575,7 +1575,7 @@
   {
     "name": "Mailspring",
     "repo_url": "https://github.com/Foundry376/Mailspring",
-    "homepage": "https://getmailspring.com/",
+    "homepage": "https://www.getmailspring.com/",
     "description": "Fast, extensible email client with unified inbox.",
     "license": "GPL-3.0",
     "category": "communication",

@@ -44,7 +44,7 @@ Editors, package managers, database GUIs, and dev utilities.
 - **[Platypus](https://github.com/sveinbjornt/Platypus)** 🍎 — Create native macOS applications from command-line scripts. [`BSD-3-Clause`](https://github.com/sveinbjornt/Platypus/blob/HEAD/LICENSE.txt) · [website](https://sveinbjorn.org/platypus)
 - **[MacPorts](https://github.com/macports/macports-base)** 🍎 — Package manager providing a large collection of open-source ports for macOS. [`BSD-3-Clause`](https://github.com/macports/macports-base/blob/master/LICENSE) · [website](https://www.macports.org/)
 - **[mas](https://github.com/mas-cli/mas)** 🍎 — Mac App Store command-line interface. [`MIT`](https://github.com/mas-cli/mas/blob/main/LICENSE) · [website](https://github.com/mas-cli/mas)
-- **[nix-darwin](https://github.com/LnL7/nix-darwin)** 🍎 — Manage your macOS system configuration using Nix. [`MIT`](https://github.com/nix-darwin/nix-darwin/blob/master/LICENSE) · [website](https://nix-darwin.org)
+- **[nix-darwin](https://github.com/nix-darwin/nix-darwin)** 🍎 — Manage your macOS system configuration using Nix. [`MIT`](https://github.com/nix-darwin/nix-darwin/blob/master/LICENSE) · [website](https://nix-darwin.org)
 - **[Buildlume](https://github.com/YamBN/Buildlume)** 🍎 — Native macOS app for building Xcode projects, packaging iOS and Mac apps, and automating builds. [`MIT`](https://github.com/YamBN/Buildlume/blob/main/LICENSE) · [website](https://yambn.github.io/Buildlume/)
 
 ## ⚡ Productivity
@@ -62,7 +62,7 @@ Window management, clipboard managers, automation, text expansion, and dictation
 - **[Cerebro](https://github.com/cerebroapp/cerebro)** — Open-source launcher to improve productivity and efficiency. [`MIT`](https://github.com/cerebroapp/cerebro/blob/master/LICENSE) · [website](https://www.cerebroapp.com/)
 - **[CopyQ](https://github.com/hluk/copyq)** — Clipboard manager with advanced features. [`GPL-3.0`](https://github.com/hluk/CopyQ/blob/master/LICENSE) · [website](https://github.com/hluk/copyq)
 - **[Daylanes](https://github.com/DomenicoDD/Daylanes)** 🍎 — Local time tracker that separates personal work and coding agent sessions in client reports. [`MIT`](https://github.com/DomenicoDD/Daylanes/blob/main/LICENSE) · [website](https://daylanes.app/)
-- **[Super Productivity](https://github.com/johannesjo/super-productivity)** — Advanced todo list with timeboxing, time tracking, and Jira/GitHub integrations. [`MIT`](https://github.com/super-productivity/super-productivity/blob/master/LICENSE) · [website](https://super-productivity.com)
+- **[Super Productivity](https://github.com/super-productivity/super-productivity)** — Advanced todo list with timeboxing, time tracking, and Jira/GitHub integrations. [`MIT`](https://github.com/super-productivity/super-productivity/blob/master/LICENSE) · [website](https://super-productivity.com)
 - **[Stretchly](https://github.com/hovancik/stretchly)** — Break-time reminder app. [`BSD-2-Clause`](https://github.com/hovancik/stretchly/blob/trunk/LICENSE) · [website](https://hovancik.net/stretchly)
 - **[Plainsay](https://github.com/conrader/plainsay)** 🍎 — Menu-bar dictation with on-device Whisper and Parakeet. [`MIT`](https://github.com/conrader/plainsay/blob/main/LICENSE) · [website](https://plainsay.app)
 - **[Open Contexts](https://github.com/zshnb/open-contexts)** 🍎 — Switch between individual Mac windows by title and save window groups. [`Apache-2.0`](https://github.com/zshnb/open-contexts/blob/main/LICENSE) · [website](https://opencontexts.app/)
@@ -75,10 +75,10 @@ Menu-bar tools, system tweaks, input customization, and archivers.
 - **[Vent](https://github.com/Fallet666/vent)** 🍎 — Menu-bar fan control with a temperature target and visual alerts for high fan speeds. [`MIT`](https://github.com/Fallet666/vent/blob/main/LICENSE)
 - **[GlowInk](https://github.com/priyanshu091/GlowInk)** 🍎 — Native macOS screen annotation with temporary glowing ink and an adjustable shared fade. [`MIT`](https://github.com/priyanshu091/GlowInk/blob/main/LICENSE) · [website](https://priyanshu091.github.io/GlowInk/)
 - **[Stats](https://github.com/exelban/stats)** 🍎 — Menu-bar system monitor: CPU, memory, disks, network, sensors, battery. [`MIT`](https://github.com/exelban/stats/blob/HEAD/LICENSE) · [website](https://mac-stats.com)
-- **[Hidden Bar](https://github.com/dwarvesf/hidden)** 🍎 — Hide menu-bar icons behind a toggleable separator. [`MIT`](https://github.com/dwarvesf/hidden) · [website](https://d.foundation/opensource)
+- **[Hidden Bar](https://github.com/consolelabs/hidden)** 🍎 — Hide menu-bar icons behind a toggleable separator. [`MIT`](https://github.com/consolelabs/hidden) · [website](https://dwarves.foundation/opensource/)
 - **[Ice](https://github.com/jordanbaird/Ice)** 🍎 *(maintenance)* — Powerful menu-bar manager: hide icons, reorder, multiple bars. [`GPL-3.0`](https://github.com/jordanbaird/Ice) · [website](https://icemenubar.app)
 - **[MonitorControl](https://github.com/MonitorControl/MonitorControl)** 🍎 — Control external display brightness/volume with native OSD. [`MIT`](https://github.com/MonitorControl/MonitorControl) · [website](https://monitorcontrol.app)
-- **[PeaZip](https://github.com/giorgiotani/PeaZip)** — Free archiver supporting 200+ formats, with encryption. [`LGPL-3.0`](https://github.com/giorgiotani/PeaZip) · [website](https://peazip.github.io)
+- **[PeaZip](https://github.com/peazip/PeaZip)** — Free archiver supporting 200+ formats, with encryption. [`LGPL-3.0`](https://github.com/peazip/PeaZip) · [website](https://peazip.github.io)
 - **[LinearMouse](https://github.com/linearmouse/linearmouse)** 🍎 — Per-device mouse/trackpad customization: scroll, speed, buttons. [`MIT`](https://github.com/linearmouse/linearmouse) · [website](https://linearmouse.app)
 - **[Finicky](https://github.com/johnste/finicky)** 🍎 — Route URLs to different browsers based on rules you define. [`MIT`](https://github.com/johnste/finicky) · [website](https://github.com/johnste/finicky)
 - **[KeyCastr](https://github.com/keycastr/keycastr)** 🍎 — Display keystrokes on screen — great for screencasts and demos. [`BSD-3-Clause`](https://github.com/keycastr/keycastr) · [website](https://github.com/keycastr/keycastr)
@@ -135,7 +135,7 @@ Players, editors, converters, and audio/video tooling.
 - **[Krita](https://github.com/KDE/krita)** — Digital painting studio for illustrators and concept artists. [`GPL-3.0`](https://github.com/KDE/krita) · [website](https://krita.org)
 - **[darktable](https://github.com/darktable-org/darktable)** — Photography workflow and RAW developer. [`GPL-3.0`](https://github.com/darktable-org/darktable) · [website](https://www.darktable.org)
 - **[RawTherapee](https://github.com/RawTherapee/RawTherapee)** — Cross-platform RAW photo processor. [`GPL-3.0`](https://github.com/RawTherapee/RawTherapee) · [website](https://rawtherapee.com)
-- **[draw.io Desktop](https://github.com/jgraph/drawio-desktop)** — Offline diagramming and whiteboarding app. [`GPL-3.0`](https://github.com/jgraph/drawio-desktop) · [website](https://www.diagrams.net)
+- **[draw.io Desktop](https://github.com/jgraph/drawio-desktop)** — Offline diagramming and whiteboarding app. [`GPL-3.0`](https://github.com/jgraph/drawio-desktop) · [website](https://www.drawio.com/)
 - **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** — Parametric 3D CAD modeler for product design and engineering. [`LGPL-2.1`](https://github.com/FreeCAD/FreeCAD) · [website](https://www.freecad.org)
 - **[LumaView](https://github.com/ixiehao/LumaView)** 🍎 — Native image viewer for folder browsing, EXIF inspection, and multipage PDFs. [`MIT`](https://github.com/ixiehao/LumaView/blob/main/LICENSE) · [website](https://ixiehao.github.io/LumaView/en/)
 
@@ -152,7 +152,7 @@ Password managers, firewalls, and system integrity tools.
 - **[Wireshark](https://github.com/wireshark/wireshark)** — Network protocol analyzer for deep packet inspection. [`GPL-2.0`](https://github.com/wireshark/wireshark) · [website](https://www.wireshark.org)
 - **[WireGuard](https://github.com/WireGuard/wireguard-apple)** 🍎 *(maintenance)* — Fast, modern VPN protocol with an official Apple-platform app. [`MIT`](https://github.com/WireGuard/wireguard-apple) · [website](https://www.wireguard.com)
 - **[OverSight](https://github.com/objective-see/OverSight)** 🍎 — Monitors your Mac's mic and webcam, alerting you when they are accessed. [`GPL-3.0`](https://github.com/objective-see/OverSight/blob/main/LICENSE.md) · [website](https://github.com/objective-see/OverSight)
-- **[MacPass](https://github.com/mstarke/MacPass)** 🍎 — Native macOS KeePass-compatible password manager. [`GPL-3.0`](https://github.com/mstarke/MacPass/blob/master/LICENSE.txt) · [website](https://macpass.app/)
+- **[MacPass](https://github.com/MacPass/MacPass)** 🍎 — Native macOS KeePass-compatible password manager. [`GPL-3.0`](https://github.com/MacPass/MacPass/blob/master/LICENSE.txt) · [website](https://macpass.app/)
 - **[Hey Mac](https://github.com/iharshitmaurya/HeyMac)** 🍎 — Face-unlock and app-lock utility for macOS. [`MIT`](https://github.com/iharshitmaurya/HeyMac/blob/main/LICENSE) · [website](https://heymacapp.com/)
 
 ## 💻 Terminal & System
@@ -194,7 +194,7 @@ Chat, email, and messaging clients.
 - **[Signal](https://github.com/signalapp/Signal-Desktop)** — Private messenger with E2E encryption by default. [`AGPL-3.0`](https://github.com/signalapp/Signal-Desktop) · [website](https://signal.org/download)
 - **[Telegram Desktop](https://github.com/telegramdesktop/tdesktop)** — Fast multi-device messenger with channels and bots. [`GPL-3.0`](https://github.com/telegramdesktop/tdesktop) · [website](https://desktop.telegram.org/)
 - **[Zulip](https://github.com/zulip/zulip-desktop)** — Threaded team chat for organized async conversation. [`Apache-2.0`](https://github.com/zulip/zulip-desktop) · [website](https://zulip.com/apps)
-- **[Mailspring](https://github.com/Foundry376/Mailspring)** — Fast, extensible email client with unified inbox. [`GPL-3.0`](https://github.com/Foundry376/Mailspring) · [website](https://getmailspring.com/)
+- **[Mailspring](https://github.com/Foundry376/Mailspring)** — Fast, extensible email client with unified inbox. [`GPL-3.0`](https://github.com/Foundry376/Mailspring) · [website](https://www.getmailspring.com/)
 - **[Session](https://github.com/oxen-io/session-desktop)** *(maintenance)* — Decentralized private messenger; onion routing, no phone number. [`GPL-3.0`](https://github.com/oxen-io/session-desktop) · [website](https://getsession.org)
 
 ## 🌐 Browsers
@@ -234,6 +234,7 @@ Popular Mac apps deliberately left out because they are not open source, even th
 - [Licenses explained](docs/licenses-explained.md)
 - [Glossary](docs/glossary.md)
 - [Status changes](docs/status-changes.md)
+- [Changelog](CHANGELOG.md)
 
 ## Contributing
 
