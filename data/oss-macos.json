@@ -442,6 +442,19 @@
     "status": "active"
   },
   {
+    "name": "Oralo",
+    "repo_url": "https://github.com/CH563/oralo",
+    "homepage": "https://oralo.fun",
+    "description": "Voice-following teleprompter that tracks your place on-device while you present.",
+    "license": "MIT",
+    "category": "productivity",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/CH563/oralo/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Stats",
     "repo_url": "https://github.com/exelban/stats",
     "homepage": "https://mac-stats.com",
