@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **135 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **136 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **135/135** licenses verified from official sources
-- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **136/136** licenses verified from official sources
+- 🍎 **62** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 > Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
@@ -11,7 +11,7 @@ A curated list of **135 open-source macOS applications** — native Mac apps plu
 ## Contents
 
 - [🛠️ Developer Tools](#developer-tools) (17)
-- [⚡ Productivity](#productivity) (16)
+- [⚡ Productivity](#productivity) (17)
 - [🧰 Utilities](#utilities) (27)
 - [🎬 Media](#media) (20)
 - [🎨 Design](#design) (9)
@@ -67,6 +67,7 @@ Window management, clipboard managers, automation, text expansion, and dictation
 - **[Plainsay](https://github.com/conrader/plainsay)** 🍎 — Menu-bar dictation with on-device Whisper and Parakeet. [`MIT`](https://github.com/conrader/plainsay/blob/main/LICENSE) · [website](https://plainsay.app)
 - **[Open Contexts](https://github.com/zshnb/open-contexts)** 🍎 — Switch between individual Mac windows by title and save window groups. [`Apache-2.0`](https://github.com/zshnb/open-contexts/blob/main/LICENSE) · [website](https://opencontexts.app/)
 - **[Talis](https://github.com/viowai/7viow-talis)** 🍎 — Native prompt editor with guided follow-up questions and reusable instruction templates. [`Apache-2.0`](https://github.com/viowai/7viow-talis/blob/main/LICENSE)
+- **[Oralo](https://github.com/CH563/oralo)** 🍎 — Voice-following teleprompter that tracks your place on-device while you present. [`MIT`](https://github.com/CH563/oralo/blob/HEAD/LICENSE) · [website](https://oralo.fun)
 
 ## 🧰 Utilities
 
