@@ -1716,6 +1716,19 @@
     "status": "active"
   },
   {
+    "name": "Drop2Read",
+    "repo_url": "https://github.com/escapism-commits/Drop2Read",
+    "homepage": "https://escapism-commits.github.io/Drop2Read/en.html",
+    "description": "Finder extension that sends books and documents to Kindle via Apple Mail.",
+    "license": "GPL-3.0-only",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/escapism-commits/Drop2Read/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "GlowInk",
     "repo_url": "https://github.com/priyanshu091/GlowInk",
     "homepage": "https://priyanshu091.github.io/GlowInk/",
