@@ -1742,6 +1742,19 @@
     "status": "active"
   },
   {
+    "name": "Fauteuil",
+    "repo_url": "https://github.com/NicoPFr/Fauteuil",
+    "homepage": "https://nicopfr.github.io/Fauteuil/",
+    "description": "Native Mac video library for local files, YouTube playlists, and public Twitch replays.",
+    "license": "MIT",
+    "category": "media",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/NicoPFr/Fauteuil/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "ezNTFS",
     "repo_url": "https://github.com/ixiehao/ezNTFS",
     "homepage": "https://ixiehao.github.io/ezNTFS/",
