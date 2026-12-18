@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **135 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **136 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **135/135** licenses verified from official sources
-- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **136/136** licenses verified from official sources
+- 🍎 **62** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 > Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
@@ -13,7 +13,7 @@ A curated list of **135 open-source macOS applications** — native Mac apps plu
 - [🛠️ Developer Tools](#developer-tools) (17)
 - [⚡ Productivity](#productivity) (16)
 - [🧰 Utilities](#utilities) (27)
-- [🎬 Media](#media) (20)
+- [🎬 Media](#media) (21)
 - [🎨 Design](#design) (9)
 - [🔒 Security & Privacy](#security-privacy) (11)
 - [💻 Terminal & System](#terminal-system) (14)
@@ -124,6 +124,7 @@ Players, editors, converters, and audio/video tooling.
 - **[Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)** — Games launcher for GOG, Amazon, and Epic Games on Linux, Windows, and macOS. [`GPL-3.0`](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/blob/main/COPYING) · [website](https://heroicgameslauncher.com)
 - **[ShotMap](https://github.com/ixiehao/ShotMap)** 🍎 — Native video storyboard generator with automatic and manual frame selection and PNG/JPG export. [`MIT`](https://github.com/ixiehao/ShotMap/blob/main/LICENSE) · [website](https://ixiehao.github.io/ShotMap/)
 - **[MP4Flow](https://github.com/ixiehao/MP4Flow)** 🍎 — Native FFmpeg front end for batch MP4 conversion, trimming, cropping, rotating, and merging. [`MIT`](https://github.com/ixiehao/MP4Flow/blob/main/LICENSE) · [website](https://ixiehao.github.io/MP4Flow/en/)
+- **[Fauteuil](https://github.com/NicoPFr/Fauteuil)** 🍎 — Native Mac video library for local files, YouTube playlists, and public Twitch replays. [`MIT`](https://github.com/NicoPFr/Fauteuil/blob/HEAD/LICENSE) · [website](https://nicopfr.github.io/Fauteuil/)
 
 ## 🎨 Design
 
