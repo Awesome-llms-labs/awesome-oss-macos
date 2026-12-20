@@ -1703,6 +1703,19 @@
     "status": "active"
   },
   {
+    "name": "Cam",
+    "repo_url": "https://github.com/cam-browser/cam-browser",
+    "homepage": "",
+    "description": "Native Swift browser for macOS 26 with Liquid Glass windows, ad and tracker blocking, and an optional on-device AI helper.",
+    "license": "MPL-2.0",
+    "category": "browsers",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/cam-browser/cam-browser/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Hey Mac",
     "repo_url": "https://github.com/iharshitmaurya/HeyMac",
     "homepage": "https://heymacapp.com/",
