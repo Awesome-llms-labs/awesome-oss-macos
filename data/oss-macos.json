@@ -1753,5 +1753,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/ixiehao/ezNTFS/blob/HEAD/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "mac-tune",
+    "repo_url": "https://github.com/rodrigomcps/mac-tune",
+    "homepage": "",
+    "description": "Checks storage, AI tool caches and battery drain on MacBooks and compares free space in a local report.",
+    "license": "MIT",
+    "category": "terminal-system",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/rodrigomcps/mac-tune/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
