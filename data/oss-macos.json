@@ -1766,5 +1766,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "TripleClick",
+    "repo_url": "https://github.com/wilu222/tripleclick",
+    "homepage": "",
+    "description": "Menu-bar app that turns a three-finger trackpad click into a middle click, with an optional middle-drag.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/wilu222/tripleclick/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
