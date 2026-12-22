@@ -1766,5 +1766,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "DIYPets",
+    "repo_url": "https://github.com/smresponsibilities/diypets",
+    "homepage": "https://github.com/smresponsibilities/diypets",
+    "description": "Cross-platform desktop pet engine in Rust with an MCP server for AI agents.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/smresponsibilities/diypets",
+    "status": "active"
   }
 ]
