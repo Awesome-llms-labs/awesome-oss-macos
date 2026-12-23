@@ -1430,6 +1430,19 @@
     "status": "active"
   },
   {
+    "name": "AkiTTY",
+    "repo_url": "https://github.com/defai-digital/akitty",
+    "homepage": "https://akitty.automatosx.com/",
+    "description": "Native macOS terminal with detachable local and SSH workspaces.",
+    "license": "MIT",
+    "category": "terminal-system",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/defai-digital/akitty/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Logseq",
     "repo_url": "https://github.com/logseq/logseq",
     "homepage": "https://logseq.com",

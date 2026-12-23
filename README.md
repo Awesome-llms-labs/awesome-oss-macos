@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **136 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **137 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **136/136** licenses verified from official sources
-- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **137/137** licenses verified from official sources
+- 🍎 **62** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 > Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
@@ -16,7 +16,7 @@ A curated list of **136 open-source macOS applications** — native Mac apps plu
 - [🎬 Media](#media) (20)
 - [🎨 Design](#design) (9)
 - [🔒 Security & Privacy](#security-privacy) (11)
-- [💻 Terminal & System](#terminal-system) (14)
+- [💻 Terminal & System](#terminal-system) (15)
 - [📝 Notes & Knowledge](#notes-knowledge) (7)
 - [💬 Communication](#communication) (6)
 - [🌐 Browsers](#browsers) (8)
@@ -174,6 +174,7 @@ Terminals, shells, tiling window managers, and CLI power tools.
 - **[lazygit](https://github.com/jesseduffield/lazygit)** — Terminal UI for Git with keyboard-driven workflows. [`MIT`](https://github.com/jesseduffield/lazygit) · [website](https://github.com/jesseduffield/lazygit)
 - **[tmux](https://github.com/tmux/tmux)** — Terminal multiplexer: sessions, windows, panes that survive disconnects. [`ISC`](https://github.com/tmux/tmux) · [website](https://github.com/tmux/tmux)
 - **[Tabby](https://github.com/Eugeny/tabby)** — Modern, highly customizable terminal for the modern age. [`MIT`](https://github.com/Eugeny/tabby/blob/master/LICENSE) · [website](https://tabby.sh)
+- **[AkiTTY](https://github.com/defai-digital/akitty)** 🍎 — Native macOS terminal with detachable local and SSH workspaces. [`MIT`](https://github.com/defai-digital/akitty/blob/HEAD/LICENSE) · [website](https://akitty.automatosx.com/)
 
 ## 📝 Notes & Knowledge
 
