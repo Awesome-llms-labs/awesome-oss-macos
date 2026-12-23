@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **136 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **137 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **136/136** licenses verified from official sources
-- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **137/137** licenses verified from official sources
+- 🍎 **62** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 > Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
@@ -12,7 +12,7 @@ A curated list of **136 open-source macOS applications** — native Mac apps plu
 
 - [🛠️ Developer Tools](#developer-tools) (18)
 - [⚡ Productivity](#productivity) (16)
-- [🧰 Utilities](#utilities) (27)
+- [🧰 Utilities](#utilities) (28)
 - [🎬 Media](#media) (20)
 - [🎨 Design](#design) (9)
 - [🔒 Security & Privacy](#security-privacy) (11)
@@ -74,6 +74,7 @@ Window management, clipboard managers, automation, text expansion, and dictation
 Menu-bar tools, system tweaks, input customization, and archivers.
 
 - **[Vent](https://github.com/Fallet666/vent)** 🍎 — Menu-bar fan control with a temperature target and visual alerts for high fan speeds. [`MIT`](https://github.com/Fallet666/vent/blob/main/LICENSE)
+- **[Drop2Read](https://github.com/escapism-commits/Drop2Read)** 🍎 — Finder extension that sends books and documents to Kindle via Apple Mail. [`GPL-3.0-only`](https://github.com/escapism-commits/Drop2Read/blob/HEAD/LICENSE) · [website](https://escapism-commits.github.io/Drop2Read/en.html)
 - **[GlowInk](https://github.com/priyanshu091/GlowInk)** 🍎 — Native macOS screen annotation with temporary glowing ink and an adjustable shared fade. [`MIT`](https://github.com/priyanshu091/GlowInk/blob/main/LICENSE) · [website](https://priyanshu091.github.io/GlowInk/)
 - **[Stats](https://github.com/exelban/stats)** 🍎 — Menu-bar system monitor: CPU, memory, disks, network, sensors, battery. [`MIT`](https://github.com/exelban/stats/blob/HEAD/LICENSE) · [website](https://mac-stats.com)
 - **[Hidden Bar](https://github.com/consolelabs/hidden)** 🍎 — Hide menu-bar icons behind a toggleable separator. [`MIT`](https://github.com/consolelabs/hidden) · [website](https://dwarves.foundation/opensource/)
