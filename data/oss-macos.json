@@ -1766,5 +1766,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "BitMatch",
+    "repo_url": "https://github.com/BitmatchApp/Bitmatch",
+    "homepage": "https://bitmatchapp.github.io/",
+    "description": "Copies camera cards to multiple drives and verifies each backup with SHA-256 by default.",
+    "license": "MIT",
+    "category": "media",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/BitmatchApp/Bitmatch/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
