@@ -87,7 +87,7 @@ If a project is archived, goes quiet for 2+ years, or changes license, update it
 
 Every PR runs:
 
-- **Link check** (lychee) over all markdown files: no dead links.
+- **Link check** (lychee) on the links your PR adds or changes: those must resolve. Dead links already in the list don't block your PR; a weekly scan tracks them in one "Dead links report" issue.
 - **Data validation** (`scripts/validate_data.py`):
   - `data/oss-macos.json` parses, every record has the required fields, `category`/`status` come from the allowed sets, verified entries carry an `https://` `source_url`;
   - every README bullet matches the format above and has a matching data record (same name and repo URL), and every record has a bullet;
