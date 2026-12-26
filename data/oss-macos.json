@@ -1766,5 +1766,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "Barrette",
+    "repo_url": "https://github.com/Leeevai/barrette",
+    "homepage": "",
+    "description": "Notch for the top of the screen with now playing, clipboard history, a file shelf with AirDrop, and system stats.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/Leeevai/barrette/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
