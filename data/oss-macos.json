@@ -559,6 +559,19 @@
     "status": "active"
   },
   {
+    "name": "uvim",
+    "repo_url": "https://github.com/celve/uvim",
+    "homepage": "https://www.uvim.app/",
+    "description": "Menu-bar app that brings a system-wide Vim mode to macOS text fields.",
+    "license": "GPL-3.0",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/celve/uvim/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Kap",
     "repo_url": "https://github.com/wulkano/Kap",
     "homepage": "https://getkap.co",

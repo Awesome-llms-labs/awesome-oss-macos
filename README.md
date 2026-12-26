@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **136 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **137 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **136/136** licenses verified from official sources
-- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **137/137** licenses verified from official sources
+- 🍎 **62** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 > Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
@@ -12,7 +12,7 @@ A curated list of **136 open-source macOS applications** — native Mac apps plu
 
 - [🛠️ Developer Tools](#developer-tools) (18)
 - [⚡ Productivity](#productivity) (16)
-- [🧰 Utilities](#utilities) (27)
+- [🧰 Utilities](#utilities) (28)
 - [🎬 Media](#media) (20)
 - [🎨 Design](#design) (9)
 - [🔒 Security & Privacy](#security-privacy) (11)
@@ -84,6 +84,7 @@ Menu-bar tools, system tweaks, input customization, and archivers.
 - **[Finicky](https://github.com/johnste/finicky)** 🍎 — Route URLs to different browsers based on rules you define. [`MIT`](https://github.com/johnste/finicky) · [website](https://github.com/johnste/finicky)
 - **[KeyCastr](https://github.com/keycastr/keycastr)** 🍎 — Display keystrokes on screen — great for screencasts and demos. [`BSD-3-Clause`](https://github.com/keycastr/keycastr) · [website](https://github.com/keycastr/keycastr)
 - **[Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements)** 🍎 — Remap keys, build complex modifications, customize input devices. [`Unlicense`](https://github.com/pqrs-org/Karabiner-Elements) · [website](https://karabiner-elements.pqrs.org/)
+- **[uvim](https://github.com/celve/uvim)** 🍎 — Menu-bar app that brings a system-wide Vim mode to macOS text fields. [`GPL-3.0`](https://github.com/celve/uvim/blob/HEAD/LICENSE) · [website](https://www.uvim.app/)
 - **[Kap](https://github.com/wulkano/Kap)** — Open-source screen recorder built with web technology. [`MIT`](https://github.com/wulkano/Kap/blob/main/LICENSE.md) · [website](https://getkap.co)
 - **[Flameshot](https://github.com/flameshot-org/flameshot)** — Powerful yet simple screenshot software with annotation tools. [`GPL-3.0`](https://github.com/flameshot-org/flameshot/blob/master/LICENSE) · [website](https://flameshot.org)
 - **[ksnip](https://github.com/ksnip/ksnip)** — Cross-platform screenshot and annotation tool. [`GPL-3.0`](https://github.com/ksnip/ksnip/blob/master/LICENSE.txt) · [website](https://github.com/ksnip/ksnip)
