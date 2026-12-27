@@ -1729,6 +1729,19 @@
     "status": "active"
   },
   {
+    "name": "Selkie",
+    "repo_url": "https://github.com/Yvsleyen00941/Selkie",
+    "homepage": "https://yorben.me/selkie/",
+    "description": "Turn the edges of the trackpad into volume and brightness sliders by holding a key.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/Yvsleyen00941/Selkie/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Any2WebP",
     "repo_url": "https://github.com/ixiehao/Any2WebP",
     "homepage": "https://ixiehao.github.io/Any2WebP/",
