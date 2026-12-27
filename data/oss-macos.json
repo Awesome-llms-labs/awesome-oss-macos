@@ -351,6 +351,19 @@
     "status": "active"
   },
   {
+    "name": "ClipStash Pro",
+    "repo_url": "https://github.com/kiku-jw/ClipStash",
+    "homepage": "https://kikuai.dev/apps/clipstash/",
+    "description": "Menu bar clipboard manager that exports selected clips to Markdown or plain text.",
+    "license": "AGPL-3.0",
+    "category": "productivity",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/kiku-jw/ClipStash/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Daylanes",
     "repo_url": "https://github.com/DomenicoDD/Daylanes",
     "homepage": "https://daylanes.app/",
@@ -829,6 +842,19 @@
     "last_commit_verified": true,
     "oss_verified": true,
     "source_url": "https://github.com/obsproject/obs-studio",
+    "status": "active"
+  },
+  {
+    "name": "Kyuva",
+    "repo_url": "https://github.com/kiku-jw/kyuva",
+    "homepage": "https://kikuai.dev/apps/kyuva/",
+    "description": "Mac teleprompter that scrolls a script near the camera at a pace set by the speaker.",
+    "license": "AGPL-3.0",
+    "category": "media",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/kiku-jw/kyuva/blob/HEAD/LICENSE",
     "status": "active"
   },
   {

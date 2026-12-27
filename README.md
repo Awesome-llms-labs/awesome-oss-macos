@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **136 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **138 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **136/136** licenses verified from official sources
-- 🍎 **61** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **138/138** licenses verified from official sources
+- 🍎 **63** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 > Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
@@ -11,9 +11,9 @@ A curated list of **136 open-source macOS applications** — native Mac apps plu
 ## Contents
 
 - [🛠️ Developer Tools](#developer-tools) (18)
-- [⚡ Productivity](#productivity) (16)
+- [⚡ Productivity](#productivity) (17)
 - [🧰 Utilities](#utilities) (27)
-- [🎬 Media](#media) (20)
+- [🎬 Media](#media) (21)
 - [🎨 Design](#design) (9)
 - [🔒 Security & Privacy](#security-privacy) (11)
 - [💻 Terminal & System](#terminal-system) (14)
@@ -62,6 +62,7 @@ Window management, clipboard managers, automation, text expansion, and dictation
 - **[AeroSpace](https://github.com/nikitabobko/AeroSpace)** 🍎 — i3-like tiling window manager for macOS. [`MIT`](https://github.com/nikitabobko/AeroSpace/blob/main/LICENSE.txt) · [website](https://nikitabobko.github.io/AeroSpace/guide)
 - **[Cerebro](https://github.com/cerebroapp/cerebro)** — Open-source launcher to improve productivity and efficiency. [`MIT`](https://github.com/cerebroapp/cerebro/blob/master/LICENSE) · [website](https://www.cerebroapp.com/)
 - **[CopyQ](https://github.com/hluk/copyq)** — Clipboard manager with advanced features. [`GPL-3.0`](https://github.com/hluk/CopyQ/blob/master/LICENSE) · [website](https://github.com/hluk/copyq)
+- **[ClipStash Pro](https://github.com/kiku-jw/ClipStash)** 🍎 — Menu bar clipboard manager that exports selected clips to Markdown or plain text. [`AGPL-3.0`](https://github.com/kiku-jw/ClipStash/blob/HEAD/LICENSE) · [website](https://kikuai.dev/apps/clipstash/)
 - **[Daylanes](https://github.com/DomenicoDD/Daylanes)** 🍎 — Local time tracker that separates personal work and coding agent sessions in client reports. [`MIT`](https://github.com/DomenicoDD/Daylanes/blob/main/LICENSE) · [website](https://daylanes.app/)
 - **[Super Productivity](https://github.com/super-productivity/super-productivity)** — Advanced todo list with timeboxing, time tracking, and Jira/GitHub integrations. [`MIT`](https://github.com/super-productivity/super-productivity/blob/master/LICENSE) · [website](https://super-productivity.com)
 - **[Stretchly](https://github.com/hovancik/stretchly)** — Break-time reminder app. [`BSD-2-Clause`](https://github.com/hovancik/stretchly/blob/trunk/LICENSE) · [website](https://hovancik.net/stretchly)
@@ -110,6 +111,7 @@ Players, editors, converters, and audio/video tooling.
 - **[mpv](https://github.com/mpv-player/mpv)** — Minimal, scriptable, high-quality media player and library. [`GPL-2.0-or-later`](https://github.com/mpv-player/mpv/blob/HEAD/LICENSE.GPL) · [website](https://mpv.io)
 - **[HandBrake](https://github.com/HandBrake/HandBrake)** — Convert video between formats, with presets for every device. [`GPL-2.0`](https://github.com/HandBrake/HandBrake/blob/HEAD/LICENSE) · [website](https://handbrake.fr)
 - **[OBS Studio](https://github.com/obsproject/obs-studio)** — Free live-streaming and screen-recording studio. [`GPL-2.0`](https://github.com/obsproject/obs-studio) · [website](https://obsproject.com)
+- **[Kyuva](https://github.com/kiku-jw/kyuva)** 🍎 — Mac teleprompter that scrolls a script near the camera at a pace set by the speaker. [`AGPL-3.0`](https://github.com/kiku-jw/kyuva/blob/HEAD/LICENSE) · [website](https://kikuai.dev/apps/kyuva/)
 - **[Audacity](https://github.com/audacity/audacity)** — Multi-track audio recording and editing. [`GPL-3.0`](https://github.com/audacity/audacity/blob/HEAD/LICENSE.txt) · [website](https://www.audacityteam.org)
 - **[LosslessCut](https://github.com/mifi/lossless-cut)** — Losslessly trim video/audio without re-encoding. [`GPL-2.0`](https://github.com/mifi/lossless-cut/blob/HEAD/LICENSE) · [website](https://losslesscut.app/)
 - **[BlackHole](https://github.com/ExistentialAudio/BlackHole)** 🍎 — Virtual audio driver to route audio between apps. [`GPL-3.0`](https://github.com/ExistentialAudio/BlackHole/blob/HEAD/LICENSE) · [website](https://existential.audio/blackhole/)
