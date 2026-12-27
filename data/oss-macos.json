@@ -1766,5 +1766,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "Kaeso",
+    "repo_url": "https://github.com/logicplanes/kaeso",
+    "homepage": "https://kaeso.app/desktop",
+    "description": "AppKit window for the console of each Kaeso gateway install, with separate storage per install.",
+    "license": "MIT",
+    "category": "developer-tools",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/logicplanes/kaeso/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
