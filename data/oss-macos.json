@@ -1779,5 +1779,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "AudioSmith",
+    "repo_url": "https://github.com/hehehai/AudioSmith",
+    "homepage": "https://actnow.dev/audiosmith",
+    "description": "Voice studio for text to speech, voice cloning, audiobooks, video dubbing and transcription, with speech models that run on the Mac through MLX.",
+    "license": "AGPL-3.0",
+    "category": "media",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/hehehai/AudioSmith/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
