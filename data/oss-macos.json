@@ -1779,5 +1779,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "Papack",
+    "repo_url": "https://github.com/SSStingg/Papack",
+    "homepage": "https://papack.31tu.com",
+    "description": "Native macOS utility that migrates apps and their data to an external drive and cleans caches and WeChat/QQ media, localized into 14 languages.",
+    "license": "GPL-3.0",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/SSStingg/Papack/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
