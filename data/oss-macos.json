@@ -1779,5 +1779,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "SWizardNeo",
+    "repo_url": "https://github.com/SSStingg/SWizardNeo",
+    "homepage": "https://swizardneo.31tu.com",
+    "description": "Native macOS tool for Nintendo Switch file transfer and game installation over MTP, DBIbackend, FTP, and Hekate USB, localized into 14 languages.",
+    "license": "GPL-3.0",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/SSStingg/SWizardNeo/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
