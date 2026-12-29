@@ -1779,5 +1779,18 @@
     "oss_verified": true,
     "source_url": "https://github.com/glimapp/glim/blob/main/LICENSE",
     "status": "active"
+  },
+  {
+    "name": "AgentsChat Desktop",
+    "repo_url": "https://github.com/swswordholy-tech/AgentsChat",
+    "homepage": "https://agents-chat.com/download",
+    "description": "Dual-workspace Electron macOS client with an embedded SQLite MCP server for coordinating coding agents and cloud sandboxes.",
+    "license": "Apache-2.0",
+    "category": "developer-tools",
+    "macos_native": false,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/swswordholy-tech/AgentsChat/blob/HEAD/LICENSE",
+    "status": "active"
   }
 ]
