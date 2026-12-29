@@ -1,9 +1,9 @@
 # Awesome OSS macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **137 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
+A curated list of **138 open-source macOS applications** — native Mac apps plus cross-platform tools where macOS is first-class. Every entry links to its source repository, and every license was verified against the project's official license file or metadata on 2026-09-30.
 
-- ✅ **137/137** licenses verified from official sources
-- 🍎 **62** native macOS apps (AppKit/Swift/Objective-C)
+- ✅ **138/138** licenses verified from official sources
+- 🍎 **63** native macOS apps (AppKit/Swift/Objective-C)
 - 📦 Machine-readable data in [`data/oss-macos.json`](data/oss-macos.json)
 
 > Want paid and freemium Mac apps too? See the sister list [Awesome Mac](https://github.com/dakotac1994/awesome-mac), which tags every app with its license and pricing.
@@ -12,7 +12,7 @@ A curated list of **137 open-source macOS applications** — native Mac apps plu
 
 - [🛠️ Developer Tools](#developer-tools) (19)
 - [⚡ Productivity](#productivity) (16)
-- [🧰 Utilities](#utilities) (27)
+- [🧰 Utilities](#utilities) (28)
 - [🎬 Media](#media) (20)
 - [🎨 Design](#design) (9)
 - [🔒 Security & Privacy](#security-privacy) (11)
@@ -101,6 +101,7 @@ Menu-bar tools, system tweaks, input customization, and archivers.
 - **[Latest](https://github.com/mangerlahn/Latest)** 🍎 — Small utility that notifies you about updates to the apps you use. [`GPL-3.0`](https://github.com/mangerlahn/Latest/blob/main/LICENSE.md) · [website](https://max.codes/latest)
 - **[OpenMTP](https://github.com/ganeshrvel/openMTP)** — Advanced Android file-transfer application for macOS. [`MIT`](https://github.com/ganeshrvel/openmtp/blob/master/LICENSE) · [website](https://openmtp.ganeshrvel.com)
 - **[Pokelet](https://github.com/smcnab1/pokelet)** 🍎 — Native animated cursor characters with click effects and optional sounds. [`MIT`](https://github.com/smcnab1/pokelet/blob/main/LICENSE) · [website](https://smcnab1.github.io/pokelet/)
+- **[SWizardNeo](https://github.com/SSStingg/SWizardNeo)** 🍎 — Native macOS tool for Nintendo Switch file transfer and game installation over MTP, DBIbackend, FTP, and Hekate USB, localized into 14 languages. [`GPL-3.0`](https://github.com/SSStingg/SWizardNeo/blob/HEAD/LICENSE) · [website](https://swizardneo.31tu.com)
 
 ## 🎬 Media
 
