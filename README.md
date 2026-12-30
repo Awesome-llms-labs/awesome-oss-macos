@@ -198,6 +198,7 @@ Chat, email, and messaging clients.
 - **[Zulip](https://github.com/zulip/zulip-desktop)** — Threaded team chat for organized async conversation. [`Apache-2.0`](https://github.com/zulip/zulip-desktop) · [website](https://zulip.com/apps)
 - **[Mailspring](https://github.com/Foundry376/Mailspring)** — Fast, extensible email client with unified inbox. [`GPL-3.0`](https://github.com/Foundry376/Mailspring) · [website](https://www.getmailspring.com/)
 - **[Session](https://github.com/oxen-io/session-desktop)** *(maintenance)* — Decentralized private messenger; onion routing, no phone number. [`GPL-3.0`](https://github.com/oxen-io/session-desktop) · [website](https://getsession.org)
+- [Alook](https://github.com/alookai/alook) - Open-source (Apache-2.0) multiplayer AI team chat for macOS, web & mobile with unlimited members, free client rooms, and local coding agent support ([alook.ai](https://alook.ai/discord-alternative)).
 
 ## 🌐 Browsers
 
