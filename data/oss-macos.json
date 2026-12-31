@@ -1742,6 +1742,19 @@
     "status": "active"
   },
   {
+    "name": "Ember",
+    "repo_url": "https://github.com/Yvsleyen00941/Ember",
+    "homepage": "https://yorben.me/ember/",
+    "description": "Shows which app is making your Mac hot or filling its memory with a short glow on that app's window.",
+    "license": "MIT",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/Yvsleyen00941/Ember/blob/main/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "Any2WebP",
     "repo_url": "https://github.com/ixiehao/Any2WebP",
     "homepage": "https://ixiehao.github.io/Any2WebP/",
