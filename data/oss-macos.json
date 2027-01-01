@@ -1001,16 +1001,16 @@
     "status": "active"
   },
   {
-    "name": "ShotMap",
-    "repo_url": "https://github.com/ixiehao/ShotMap",
-    "homepage": "https://ixiehao.github.io/ShotMap/",
+    "name": "ClipArray",
+    "repo_url": "https://github.com/ixiehao/ClipArray",
+    "homepage": "https://ixiehao.github.io/ClipArray/",
     "description": "Native video storyboard generator with automatic and manual frame selection and PNG/JPG export.",
     "license": "MIT",
     "category": "media",
     "macos_native": true,
     "last_commit_verified": true,
     "oss_verified": true,
-    "source_url": "https://github.com/ixiehao/ShotMap/blob/main/LICENSE",
+    "source_url": "https://github.com/ixiehao/ClipArray/blob/main/LICENSE",
     "status": "active"
   },
   {

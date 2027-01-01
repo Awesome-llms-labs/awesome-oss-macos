@@ -124,7 +124,7 @@ Players, editors, converters, and audio/video tooling.
 - **[Background Music](https://github.com/kyleneideck/BackgroundMusic)** 🍎 — macOS audio utility: per-app volumes, auto-pause, and system-audio recording. [`GPL-2.0`](https://github.com/kyleneideck/BackgroundMusic/blob/master/LICENSE) · [website](https://github.com/kyleneideck/BackgroundMusic)
 - **[SwitchAudioSource](https://github.com/deweller/switchaudio-osx)** 🍎 — Change the macOS audio source from the command line. [`MIT`](https://github.com/deweller/switchaudio-osx/blob/master/license.txt) · [website](https://github.com/deweller/switchaudio-osx)
 - **[Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)** — Games launcher for GOG, Amazon, and Epic Games on Linux, Windows, and macOS. [`GPL-3.0`](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/blob/main/COPYING) · [website](https://heroicgameslauncher.com)
-- **[ShotMap](https://github.com/ixiehao/ShotMap)** 🍎 — Native video storyboard generator with automatic and manual frame selection and PNG/JPG export. [`MIT`](https://github.com/ixiehao/ShotMap/blob/main/LICENSE) · [website](https://ixiehao.github.io/ShotMap/)
+- **[ClipArray](https://github.com/ixiehao/ClipArray)** 🍎 — Native video storyboard generator with automatic and manual frame selection and PNG/JPG export. [`MIT`](https://github.com/ixiehao/ClipArray/blob/main/LICENSE) · [website](https://ixiehao.github.io/ClipArray/)
 - **[MP4Flow](https://github.com/ixiehao/MP4Flow)** 🍎 — Native FFmpeg front end for batch MP4 conversion, trimming, cropping, rotating, and merging. [`MIT`](https://github.com/ixiehao/MP4Flow/blob/main/LICENSE) · [website](https://ixiehao.github.io/MP4Flow/en/)
 
 ## 🎨 Design
