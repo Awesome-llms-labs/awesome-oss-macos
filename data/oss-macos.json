@@ -780,6 +780,19 @@
     "status": "active"
   },
   {
+    "name": "Rustype",
+    "repo_url": "https://github.com/poopsterbate/Rustype",
+    "homepage": "",
+    "description": "Type Simplified or Traditional Chinese offline with Pinyin and see tone marks and English definitions in the candidate window.",
+    "license": "GPL-3.0",
+    "category": "utilities",
+    "macos_native": true,
+    "last_commit_verified": true,
+    "oss_verified": true,
+    "source_url": "https://github.com/poopsterbate/Rustype/blob/HEAD/LICENSE",
+    "status": "active"
+  },
+  {
     "name": "IINA",
     "repo_url": "https://github.com/iina/iina",
     "homepage": "https://iina.io",
